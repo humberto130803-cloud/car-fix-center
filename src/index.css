@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #D72638;
+  --color-primary-dark: #1A1A1A;
+  --color-primary-light: #E84A5A;
+  --color-carbon: #3D3D3D;
+  --color-steel: #6B6B6B;
+  --color-offwhite: #F5F5F5;
+
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  html {
+    background: #1A1A1A;
+  }
+  body {
+    font-family: var(--font-body);
+    background: #1A1A1A;
+    color: white;
+    -webkit-font-smoothing: antialiased;
+  }
+}

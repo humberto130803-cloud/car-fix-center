@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Car Fix Center",
+    "category": "Taller de chapa y pintura",
+    "address": "C. Bonifacio Pereira, Panamá, Provincia de Panamá",
+    "phone": "6977-3690",
+    "website": "",
+    "hours": {
+      "miércoles": "8 a.m.–6 p.m."
+    },
+    "rating": "4.9",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Helmont González\n2 opiniones · 4 fotos",
+        "stars": "5",
+        "text": "¡Excelente servicio, súper recomendado!\n\nLlevé mi Geely Coolray a Car Fix Center por una abolladura y un rayón, y quedé…"
+      },
+      {
+        "name": "Helmont González\n2 opiniones · 4 fotos",
+        "stars": "5",
+        "text": "¡Excelente servicio, súper recomendado!\n\nLlevé mi Geely Coolray a Car Fix Center por una abolladura y un rayón, y quedé…"
+      },
+      {
+        "name": "Aguirre, Carlos\n3 opiniones · 3 fotos",
+        "stars": "5",
+        "text": "Quedé muy satisfecho con el trabajo de chapistería realizado. La calidad del acabado fue excelente y, además, el vehículo fue entregado en el menor tiempo posible, cumpliendo exactamente con lo prometido. Sin duda, un servicio responsable, eficiente y totalmente recomendable."
+      },
+      {
+        "name": "Aguirre, Carlos\n3 opiniones · 3 fotos",
+        "stars": "5",
+        "text": "Quedé muy satisfecho con el trabajo de chapistería realizado. La calidad del acabado fue excelente y, además, el vehículo fue entregado en el menor tiempo posible, cumpliendo exactamente con lo prometido. Sin duda, un servicio responsable, eficiente y totalmente recomendable."
+      },
+      {
+        "name": "Antonio jose miranda ortega\n2 opiniones",
+        "stars": "5",
+        "text": "Excellente servicio. Definitivamente recomendado. El trabajo fue realizado de buena manera y con gran calidad, así como la atención al cliente fue muy buena."
+      },
+      {
+        "name": "Antonio jose miranda ortega\n2 opiniones",
+        "stars": "5",
+        "text": "Excellente servicio. Definitivamente recomendado. El trabajo fue realizado de buena manera y con gran calidad, así como la atención al cliente fue muy buena."
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T01:17:08.254944"
+}
